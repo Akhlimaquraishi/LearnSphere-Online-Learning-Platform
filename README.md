@@ -134,3 +134,11 @@ If you find this project interesting, feel free to explore the design and share 
 ---
 
 ### Thank You for Visiting LearnSphere! 🎓
+## 🔗 Live Prototype
+
+Explore the interactive LearnSphere design created using Figma.
+
+👉 **[View Interactive Figma Prototype](figma.com/proto/ThrUHd79nbX4oHr9PWvKtJ/Learn-Sphere-–-EdTech-Learning-Platform?node-id=2-6&p=f&t=TvRgXfrf3xoQIRdU-0&scaling=min-zoom&content-scaling=fixed&page-id=2%3A6&starting-point-node-id=20%3A2726&show-proto-sidebar=1&fuid=1709689059134754337)**
+
+
+
